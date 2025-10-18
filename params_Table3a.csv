@@ -1,0 +1,19 @@
+arc,p_noai,p_ai,note
+"1,2",1.0,1.0,Start
+"2,3",0.0,0.6,AI branch on
+"2,4",1.0,0.4,Complements p23
+"3,4",1.0,1.0,To main design
+"4,5",1.0,1.0,Design branch 1
+"4,6",1.0,1.0,Design branch 2
+"5,7",1.0,1.0,Merge to node 7
+"6,7",1.0,1.0,Merge to node 7
+"7,1",0.03,0.02,Pivot (rare)
+"7,8",0.97,0.98,=1-p71
+"8,9",1.0,1.0,Static analysis
+"9,10",0.56,0.77,=1-p97
+"9,7",0.44,0.23,Review rework
+"10,11",1.0,1.0,Build/deploy
+"11,12",0.72,0.84,Pass integration
+"11,10",0.28,0.16,Retest
+"12,13",0.85,0.9,Accept
+"12,4",0.15,0.1,Acceptance rework

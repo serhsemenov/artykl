@@ -1,0 +1,19 @@
+arc,k_noai,theta_noai,k_ai,theta_ai,note
+"1,2",2.0,0.1,2.0,0.1,Init
+"2,3",2.0,0.05,2.0,0.05,Decision hop
+"2,4",2.0,0.05,2.0,0.05,Decision hop
+"3,4",3.0,0.5,3.0,0.5,Design entry
+"4,5",4.0,0.875,4.0,0.875,Design branch 1
+"4,6",3.0,1.0,3.0,1.0,Design branch 2
+"5,7",2.0,0.4,2.0,0.4,Merge path
+"6,7",2.0,0.35,2.0,0.35,Merge path
+"7,1",2.0,0.5,2.0,0.5,Pivot
+"7,8",3.0,0.4,3.0,0.4,To auto checks
+"8,9",2.0,0.3,2.0,0.3,Static checks
+"9,10",2.0,0.5,2.0,0.5,To build
+"9,7",2.0,1.05,2.0,0.875,Rework duration
+"10,11",5.0,0.5,5.0,0.5,Build/deploy
+"11,12",3.0,0.5,3.0,0.5,Pass to acceptance
+"11,10",2.0,0.7,2.0,0.56,Redeploy duration
+"12,13",2.0,0.2,2.0,0.2,Finalize
+"12,4",4.0,0.5,4.0,0.5,Acceptance rework
